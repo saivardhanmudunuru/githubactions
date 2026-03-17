@@ -1,0 +1,8 @@
+name: push_workflow
+on: [push]
+jobs:
+  test-job:
+    runs-on: ubuntu-latest
+    steps:
+    - name: first_step
+      run: echo "helioo worlddd"
